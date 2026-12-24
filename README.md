@@ -1,45 +1,36 @@
-# 👨‍💻 Hey!! I'm Ankit Arya 🚀
-**Aspiring Data Scientist | Machine Learning | Generative AI** 📍 Bengaluru, India
+![Ankit Arya • Applied AI, machine learning and data analytics • Bengaluru, India](ankit-arya.png)
 
-## 💫 About Me
-- 👾 MCA (2026) Data Science graduate, curious about ML, data and building real solutions
-- 👾 Built MLGuard, a dataset audit tool that catches data leakage and drift
-- 👾 Completed the 240-hour HCLTech AI LLM Developer program
-- 👾 Currently learning RAG, LangChain, LangGraph and Agentic AI
-- 🎯 Looking for a Data Science / ML / AI Intern role
+[**LinkedIn**](https://www.linkedin.com/in/ankit-arya0b58543a8/) · [**Email**](mailto:ankitarya.professional@gmail.com) · [**All repositories**](https://github.com/imankitcoder?tab=repositories)
 
-## 🔗 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankit-arya0b58543a8)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ankitarya.professional@gmail.com)
+I build tools that help people check the numbers behind an AI answer. Two questions have shaped my recent work. **Can I trust a perfect model score?** And **what happens when two sensors report at different times?**
 
-## 🛠 Tech Stack
+I'm an MCA graduate from Medi-Caps University (2026). During the 240-hour HCLTech AI LLM Developer program, I built an electric vehicle knowledge assistant. I'm based in Bengaluru and open to internships and junior roles in applied AI, machine learning and data analytics.
 
-**Languages & Databases**
+## Selected work
 
-<img src="https://skillicons.dev/icons?i=py,sqlite,mysql" />
+### [MLGuard](https://github.com/imankitcoder/MLGuard) · Model auditing
 
-**Data Science & ML**
+On Titanic, a logistic regression model scored **1.00 F1**. The column `alive` gave away the answer. Removing it brought F1 to **0.76**. MLGuard flags suspicious features, compares baseline models and shows where predictions fail.
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
+[Inspect the audit notebook](https://github.com/imankitcoder/MLGuard/blob/main/MLGuard_Audit.ipynb) · [View the Titanic dashboard](https://github.com/imankitcoder/MLGuard/blob/main/images/titanic_dashboard.png)
 
-**Generative AI**
+### [AirLens AI](https://github.com/imankitcoder/imankitcoder/blob/main/AirLens.md) · Air quality copilot
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
+Peenya's last reading was nine days older than Bapuji Nagar's. I used SQL to find the latest hour **both stations measured**. The copilot uses Gemini tool calling for comparisons and retrieves cited explanations with FAISS.
 
-**BI & Tools**
+[Read the case study](https://github.com/imankitcoder/imankitcoder/blob/main/AirLens.md) · 428 PM2.5 readings · 3 Bengaluru stations · 8 automated checks
 
-<img src="https://skillicons.dev/icons?i=powerbi,excel,git,github" />
+## More projects
 
-## 🚀 Featured Projects
-- 🛡️ **MLGuard**: Dataset and model audit copilot (leakage, drift, fitness score)
-- 🏠 **Bengaluru House Price Analysis**: EDA on 11,000+ listings
-- 📊 **Blinkit Sales Dashboard**: Power BI + DAX KPI dashboard
+| Project | What you can explore |
+| :--- | :--- |
+| [Local document Q&A](https://github.com/imankitcoder/rag-pipeline-faiss-ollama/blob/main/RAG_Project.ipynb) | How LangChain, Hugging Face embeddings, FAISS and Ollama work together in a retrieval pipeline. |
+| [Bengaluru housing](https://github.com/imankitcoder/BLR-real-estate-insights) | How prices varied by neighbourhood across 11,055 cleaned listings, and why floor area alone tells only part of the story. |
+| [Amazon sales](https://github.com/imankitcoder/Amazon-Sales-Analysis-PowerBI) | A Power BI dashboard for comparing revenue, costs and profit by region and product category. |
 
-![Views](https://komarev.com/ghpvc/?username=imankitcoder&color=blue)
+## Tools I use
 
-## 🐍 Contribution Snake
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imankitcoder/imankitcoder/output/github-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/imankitcoder/imankitcoder/output/github-snake.svg" />
-</picture>
+**Data** · Python, SQL, SQLite, pandas, NumPy, SciPy  
+**Machine learning** · scikit-learn, cross-validation, leakage and drift checks, Isolation Forest  
+**Generative AI** · Gemini, LangChain, Hugging Face, FAISS, Ollama  
+**Visualization** · Streamlit, Folium, Power BI, DAX, Excel, Matplotlib, Seaborn
