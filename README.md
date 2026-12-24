@@ -1,6 +1,6 @@
 ![Ankit Arya • Applied AI, machine learning and data analytics • Bengaluru, India](ankit-arya.png)
 
-[**LinkedIn**](https://www.linkedin.com/in/ankit-arya0b58543a8/) · [**Email**](mailto:ankitarya.professional@gmail.com) · [**All repositories**](https://github.com/imankitcoder?tab=repositories)
+[**LinkedIn**](https://www.linkedin.com/in/ankit-arya-0b58543a8/) · [**Email**](mailto:ankitarya.professional@gmail.com) · [**All repositories**](https://github.com/imankitcoder?tab=repositories)
 
 I build tools that help people check the numbers behind an AI answer. Two questions have shaped my recent work. **Can I trust a perfect model score?** And **what happens when two sensors report at different times?**
 
